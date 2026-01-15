@@ -1,0 +1,98 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body{
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     text-align: center;
+     background-color: hsl(0, 0%, 8%);
+
+}
+
+.card{
+   height: 560px;
+   width: 350px;
+   text-align: center;
+   border-radius: 9px;
+   margin-top: 8%;
+   background-color: hsl(0, 0%, 12%);
+}
+
+.card img{
+    border-radius: 200%;
+    width: 22%;
+    margin-top: 40px;    
+
+}
+
+.card h1{
+     margin-top: 16px;
+     font-family: 'Inter', sans-serif;
+     color: hsl(0, 0%, 100%);
+     font-size: 25px;
+     font-weight: 7%;
+
+}
+
+.location {
+    color: hsl(75, 94%, 57%);
+    font-family: 'Inter', sans-serif;
+    margin-top: 10px;
+    font-size: 14px;
+    text-transform: capitalize;
+    font-weight: 300;
+
+
+}
+
+
+ .bio{
+   color: hsl(0, 0%, 70%);
+   font-family: 'Inter', sans-serif;
+   margin-top: 19px;
+   font-size: 16px;
+   font-weight: 150;
+
+}
+
+.button{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+    
+
+
+}
+
+.button a{
+   background-color: hsl(0, 0%, 20%);
+   color: white;
+   padding: 12px 20px;
+   border: none;
+   border-radius: 8px;
+   cursor: pointer;
+   font-size: 15px;
+   font-weight: 500;
+   transition: all 0.3s ease-in-out;
+   font-family: 'Inter', sans-serif;
+   margin-left: 30px;
+   margin-right: 30px;
+   text-decoration: none;
+
+   
+
+}
+
+.button a:hover{
+      background-color: hsl(75, 94%, 57%);
+      color: black;
+
+
+}
+
